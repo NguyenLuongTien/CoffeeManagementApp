@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_trangchu"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    tools:context=".MainActivity_trangchu">
+
+    <!-- Nút Lập Hóa đơn -->
+
+    <TextView
+        android:id="@+id/textViewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="48dp"
+        android:text="Trang Chủ"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <!-- Nút Quản lý Sản phẩm -->
+    <Button
+        android:id="@+id/btnManageProducts"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:text="Quản lý Sản phẩm"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnOrder"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:text="Order"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnCreateInvoice"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:text="Lập Hóa đơn"
+        android:textSize="18sp" />
+
+    <!-- Nút Lịch sử Hóa đơn -->
+    <Button
+        android:id="@+id/btnInvoiceHistory"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:text="Lịch sử Hóa đơn"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnBaocaoTk"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:text="Báo cáo thống kê"
+        android:textSize="18sp" />
+
+    <!-- Nút Đăng xuất -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đăng xuất"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:backgroundTint="?attr/colorError"
+        android:textColor="?attr/colorOnError"
+        style="@style/Widget.Material3.Button.ElevatedButton"/>
+
+</LinearLayout>
