@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_lichsuhoadon"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity_LichSuHoaDon">
+
+    <!-- Tiêu đề trang -->
+
+    <!-- Danh sách các hóa đơn đã lưu -->
+
+    <TextView
+        android:id="@+id/textViewHistoryTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="24dp"
+        android:text="Lịch Sử Hóa Đơn"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <ListView
+        android:id="@+id/listViewHistory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        tools:listitem="@android:layout/simple_list_item_2" />
+
+    <Button
+        android:id="@+id/btnTrangchu2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quay về trang chủ"
+        android:textSize="20sp" />
+    <!-- Dòng tools:listitem ở trên chỉ để xem trước trong trình thiết kế.
+         Bạn sẽ cần một layout item tùy chỉnh để hiển thị đẹp hơn. -->
+
+</LinearLayout>
